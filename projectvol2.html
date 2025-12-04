@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ambalan Ertuğrul Ghazi - Halime Hatun | SMAIT ASM</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            scroll-behavior: smooth;
+        }
+
+        /* HEADER */
+        header {
+            background: #2c3e50;
+            padding: 15px 40px;
+            color: #fff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.25);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        header img {
+            height: 60px;
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+            padding: 0;
+            margin: 0;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            text-shadow: 0 0 8px rgba(0,0,0,0.9);
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        nav ul li a:hover {
+            color: #1abc9c;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            background: linear-gradient(#00000080, #00000080),
+            url('https://anaksholeh.sch.id/storage/437/IMG-20211115-WA0023.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 75vh;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .hero h1 { font-size: 2.8rem; margin: 0; }
+        .hero p { font-size: 1.2rem; margin-top: 10px; }
+        .btn {
+            background: #1abc9c;
+            padding: 12px 22px;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 20px;
+            font-size: 1.1rem;
+            transition: 0.3s;
+        }
+        .btn:hover { background: #16a085; }
+
+        /* PROFIL */
+        .container {
+            max-width: 900px;
+            margin: 50px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.15);
+        }
+        .section-title {
+            font-size: 1.4rem;
+            margin-top: 25px;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        .list {
+            margin-left: 20px;
+            margin-top: 10px;
+            line-height: 1.7;
+        }
+
+        /* SECTION KEGIATAN */
+        .section.bg-kegiatan {
+            padding: 60px 20px;
+            background: #2c3e50;
+            text-align: center;
+            color: white;
+        }
+        .section.bg-kegiatan h2 {
+            color: white;
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+        }
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        .card {
+            background-size: cover;
+            background-position: center;
+            padding: 25px;
+            border-radius: 0;
+            aspect-ratio: 1 / 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            box-shadow: 0 0 15px rgba(0,0,0,0.25);
+            transition: 0.3s;
+            color: white;
+            text-shadow: 0 0 8px rgba(0,0,0,0.9);
+        }
+        .card:hover {
+            transform: translateY(-6px);
+        }
+
+        /* GALERI */
+        .gallery {
+            padding: 60px 20px;
+            background: #fdfdfd;
+            text-align: center;
+        }
+        .gallery h2 {
+            font-size: 2rem;
+            color: #2c3e50;
+            margin-bottom: 30px;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+        .gallery-grid img {
+            width: 100%;
+            border-radius: 10px;
+            height: 200px;
+            object-fit: cover;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+        .gallery-grid img:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            background: #2c3e50;
+            text-align: center;
+            padding: 18px;
+            color: #fff;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="https://i.imageupload.app/1e02325478c30e2856a2.png" alt="Logo Ambalan">
+    <nav>
+        <ul>
+            <li><a href="#">Beranda</a></li>
+            <li><a href="#profil">Profil Ambalan</a></li>
+            <li><a href="#kegiatan">Kegiatan</a></li>
+            <li><a href="#galeri">Galeri</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Ambalan Ertuğrul Ghazi - Halime Hatun</h1>
+    <p>Scout SMAIT Anak Sholeh Mataram (by : Aliif, Ammar, Zuhairi)</p>
+    <a href="#profil" class="btn">About Us</a>
+</div>
+
+<!-- PROFIL -->
+<div id="profil" class="container">
+    <h2>Ambalan Ertuğrul Ghazi - Halime Hatun</h2>
+    <p>Ambalan SMAIT Anak Sholeh Mataram merupakan wadah bagi peserta didik dalam mengembangkan karakter, kepemimpinan, dan ketakwaan melalui kegiatan kepramukaan.</p>
+
+    <div class="section-title">Identitas Ambalan</div>
+    <div class="list">
+        • Nama Putra: <b>Ertuğrul Ghazi</b><br>
+        • Nama Putri: <b>Halime Hatun</b><br>
+        • Gugus Depan: <b>05.023 — 05.024</b><br>
+        • Pangkalan: <b>SMAIT Anak Sholeh Mataram</b>
+    </div>
+
+    <div class="section-title">Visi</div>
+    <p>Menjadi ambalan yang unggul, berprestasi, berkarakter Islami, serta mampu memberi manfaat bagi masyarakat.</p>
+
+    <div class="section-title">Misi</div>
+    <div class="list">
+        1. Membina mental, fisik, dan spiritual anggota.<br>
+        2. Menumbuhkan sikap kepemimpinan dan kerja sama.<br>
+        3. Mengembangkan berbagai keterampilan melalui kegiatan pramuka.<br>
+        4. Aktif berpartisipasi dalam kegiatan sosial dan lingkungan.<br>
+        5. Menciptakan generasi yang disiplin dan bertanggung jawab.
+    </div>
+</div>
+<!-- GALERI -->
+<div id="galeri" class="gallery">
+    <h2>Galeri Kegiatan Ambalan</h2>
+
+    <div class="gallery-grid">
+        <img src="https://image2url.com/images/1764684972914-3057ac9d-1a78-4f43-9487-d06a3a8a585e.jpeg">
+        <img src="https://i.imageupload.app/87321b493f9511164acb.jpeg">
+        <img src="https://i.imageupload.app/809985c0116418a56e9a.jpeg">
+        <img src="https://i.imageupload.app/6c0d52c19c10fcaee5e2.jpeg">
+        <img src="https://i.imageupload.app/a1ff7584dd0b5423cc62.jpeg">
+        <img src="https://i.imageupload.app/43576131d40f673826a7.jpeg">
+        <img src="https://i.imageupload.app/022cd62bd039ed6024c6.jpeg">
+        <img src="https://i.imageupload.app/efa3e4f80339837324b9.jpeg">
+        <img src="https://i.imageupload.app/76a4269193dc2a4da90e.jpeg">
+        <img src="https://i.imageupload.app/80b9c0a844e32843b033.jpeg">
+        <img src="https://i.imageupload.app/b7d81ff1ac36f9db6889.jpeg">
+        <img src="https://i.imageupload.app/e79bc78cbfc83489c04c.jpeg">
+        <img src="https://i.imageupload.app/bd0a4c416c31643edca0.jpeg">
+        <img src="https://i.imageupload.app/a7e1097125492bfd294b.jpeg">
+        <img src="https://i.imageupload.app/e7e3b63e0a9c1c6f4930.jpeg">
+        <img src="https://i.imageupload.app/4c633d471cdc38dde379.jpeg">
+        <img src="https://i.imageupload.app/d55f3821e7dd9ff0c113.jpeg">
+        <img src="https://i.imageupload.app/ea005e9fb201f3bb99f5.jpeg">
+        <img src="https://i.imageupload.app/d44a34704d673fb468db.jpeg">
+        <img src="https://i.imageupload.app/db448148b0b8323b3dc2.jpeg">
+    </div>
+</div>
+
+<!-- KEGIATAN -->
+<div id="kegiatan" class="section bg-kegiatan">
+    <h2>Kegiatan Unggulan Ambalan</h2>
+
+    <div class="cards">
+        <div class="card" style="background-image: url('https://i.imageupload.app/0ecf2f239e24e935f406.jpeg" alt="images');">
+            <h3>Latihan Rutin</h3>
+            <p>Pembinaan fisik, mental, dan spiritual anggota dilakukan setiap pekan.</p>
+        </div>
+
+        <div class="card" style="background-image: url('https://i.imageupload.app/99ca996e6c9bc17f215d.jpeg" alt="images');">
+            <h3>Bakti Sosial</h3>
+            <p>Kegiatan sosial sebagai wujud kepedulian terhadap masyarakat.</p>
+        </div>
+
+        <div class="card" style="background-image: url('https://i.imageupload.app/6c0d52c19c10fcaee5e2.jpeg" alt="images');">
+            <h3>Kompetisi</h3>
+            <p>Aktif mengikuti lomba tingkat kota, provinsi hingga nasional.</p>
+        </div>
+
+        <div class="card" style="background-image: url('https://i.imageupload.app/809985c0116418a56e9a.jpeg" alt="images');">
+            <h3>Kemah Gabungan</h3>
+            <p>Mengikuti kegiatan perkemahan bersama sekolah lainnya.</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    © 2025 Ambalan Ertuğrul Ghazi - Halime Hatun | SMAIT Anak Sholeh Mataram | @ansshcout_
+</footer>
+
+</body>
+</html>
